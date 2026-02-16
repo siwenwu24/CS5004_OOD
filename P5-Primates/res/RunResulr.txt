@@ -1,0 +1,139 @@
+/Users/siwenwu/Library/Java/JavaVirtualMachines/openjdk-21.0.1/Contents/Home/bin/java -javaagent:/Applications/IntelliJ IDEA.app/Contents/lib/idea_rt.jar=49370:/Applications/IntelliJ IDEA.app/Contents/bin -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /Users/siwenwu/Desktop/Project5-Primates/target/classes primates.Main
+transfer George to enclosure successfully
+transfer Amelia to enclosure successfully
+transfer Max to enclosure successfully
+transfer Sophia to enclosure successfully
+transfer Max to isolation successfully
+transfer Charlie to enclosure successfully
+Cannot transfer null to enclosure.
+transfer Lily to enclosure successfully
+transfer Oscar to enclosure successfully
+transfer Zoe to enclosure successfully
+transfer Felix to enclosure successfully
+transfer Nora to enclosure successfully
+transfer Max to enclosure successfully
+transfer Nora to isolation successfully
+All monkeys in the sanctuary:
+Location: Isolation, Name: Nora, Sex: Female, Favorite Food: LEAVES
+Location: Isolation, Name: null, Sex: null, Favorite Food: null
+Location: Isolation, Name: null, Sex: null, Favorite Food: null
+Location: MANGABEY, Name: Sophia, Sex: Female, Favorite Food: SEEDS
+Location: TAMARIN, Name: Zoe, Sex: Female, Favorite Food: EGGS
+Location: HOWLER, Name: Max, Sex: Male, Favorite Food: LEAVES
+Location: GUEREZA, Name: Amelia, Sex: Female, Favorite Food: NUTS
+Location: GUEREZA, Name: Felix, Sex: Male, Favorite Food: FRUITS
+Location: SQUIRREL, Name: Lily, Sex: Female, Favorite Food: INSECTS
+Location: SAKI, Name: Charlie, Sex: Male, Favorite Food: EGGS
+Location: SPIDER, Name: Oscar, Sex: Male, Favorite Food: TREESAP
+Location: DRILL, Name: George, Sex: Male, Favorite Food: FRUITS
+All monkeys in the sanctuary sorted by name:
+Name: Amelia
+Species: GUEREZA
+Sex: Female
+Size: 10.0
+Weight: 28.5
+Age: 6
+FavoriteFood: NUTS
+Received Medical Attention: No
+
+Name: Charlie
+Species: SAKI
+Sex: Male
+Size: 10.5
+Weight: 30.0
+Age: 8
+FavoriteFood: EGGS
+Received Medical Attention: No
+
+Name: Felix
+Species: GUEREZA
+Sex: Male
+Size: 12.0
+Weight: 33.0
+Age: 6
+FavoriteFood: FRUITS
+Received Medical Attention: No
+
+Name: George
+Species: DRILL
+Sex: Male
+Size: 12.5
+Weight: 35.0
+Age: 5
+FavoriteFood: FRUITS
+Received Medical Attention: No
+
+Name: Lily
+Species: SQUIRREL
+Sex: Female
+Size: 8.7
+Weight: 22.0
+Age: 3
+FavoriteFood: INSECTS
+Received Medical Attention: No
+
+Name: Max
+Species: HOWLER
+Sex: Male
+Size: 11.2
+Weight: 32.0
+Age: 7
+FavoriteFood: LEAVES
+Received Medical Attention: No
+
+Name: Nora
+Species: HOWLER
+Sex: Female
+Size: 13.2
+Weight: 37.5
+Age: 7
+FavoriteFood: LEAVES
+Received Medical Attention: Yes
+
+Name: Oscar
+Species: SPIDER
+Sex: Male
+Size: 14.3
+Weight: 40.0
+Age: 9
+FavoriteFood: TREESAP
+Received Medical Attention: No
+
+Name: Sophia
+Species: MANGABEY
+Sex: Female
+Size: 9.8
+Weight: 29.0
+Age: 4
+FavoriteFood: SEEDS
+Received Medical Attention: No
+
+Name: Zoe
+Species: TAMARIN
+Sex: Female
+Size: 7.5
+Weight: 18.5
+Age: 2
+FavoriteFood: EGGS
+Received Medical Attention: No
+
+Name: null
+Species: null
+Sex: null
+Size: 0.0
+Weight: 0.0
+Age: 0
+FavoriteFood: null
+Received Medical Attention: No
+
+Name: null
+Species: null
+Sex: null
+Size: 0.0
+Weight: 0.0
+Age: 0
+FavoriteFood: null
+Received Medical Attention: No
+
+
+Process finished with exit code 0
